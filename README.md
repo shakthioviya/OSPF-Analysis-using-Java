@@ -26,6 +26,7 @@ Each router runs Dijkstra’s algorithm to compute shortest paths.
 A routing table is generated for every router showing:
 
 Destination router
+Minimum path cost
 
 
 🛠️ Tech Stack
@@ -37,4 +38,4 @@ Platform: Command Line / Console Application
 
 This project demonstrates how OSPF uses Dijkstra’s algorithm to build routing tables and determine shortest paths. It provides a clear and simplified way to understand link-state routing protocols through a Java-based simulation.
 
-Minimum path cost
+
